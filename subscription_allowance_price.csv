@@ -1,0 +1,10 @@
+subscriptionPackage,tier,smAllowance,priceEur,priceDkk,priceUsd,id,min_smAllowance
+Essential,1,20.0,500.0,3720.0,585.0,2,0.0
+Essential,2,200.0,2000.0,14880.0,2340.0,3,21.0
+Essential,3,-1.0,6000.0,44640.0,7020.0,4,201.0
+Premium,1,5.0,3000.0,22320.0,3510.0,8,0.0
+Premium,2,50.0,7500.0,55800.0,8775.0,9,6.0
+Premium,3,500.0,15000.0,111600.0,17550.0,10,51.0
+Professional,1,5.0,1200.0,8928.0,1404.0,5,0.0
+Professional,2,50.0,4000.0,29760.0,4680.0,6,6.0
+Professional,3,500.0,12000.0,89280.0,14040.0,7,51.0

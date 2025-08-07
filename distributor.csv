@@ -1,0 +1,6 @@
+distributor,country,currency,id
+direct,Denmark,DKK,2
+distributor_1,Germany,EUR,3
+distributor_2,US,USD,4
+distributor_3,the Netherlands,EUR,5
+distributor_4,Austria,EUR,6
